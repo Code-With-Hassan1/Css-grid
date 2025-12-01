@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body {
+  background: #222b4e;
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  width: 900px;
+  margin: auto;
+}
+
+/* basic colors */
+.item.green { background: #6CC04A; }
+.item.red   { background: #E4342B; }
+.item.yellow{ background: #F5B134; }
+
+.tall {
+  grid-row: span 3; 
+}
+
+.wide {
+  grid-column: span 2; 
+  height: 120px;
+}
+
+.item:not(.tall):not(.wide) {
+  height: 100px;
+}
+
+</style>
+</head>
+<body>
+    <div class="grid">
+  <div class="item green tall"></div>
+  <div class="item green wide"></div>
+  <div class="item red"></div>
+
+  <div class="item yellow"></div>
+<div class="item red"></div>
+  <div class="item green tall"></div>
+
+<div class="item red"></div>
+<div class="item yellow"></div>
+</div>
+
+    
+</body>
+</html>
